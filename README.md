@@ -8,8 +8,6 @@ Welcome to my GitHub profile! I'm passionate about building cool and impactful p
   - LinkedIn: [Dishank Girase](https://www.linkedin.com/in/dishankgirase/)
   - Email: dishugirase002@gmail.com
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/156rEq8D0ZnDGRhLiapM4EdwmYfUb0yRr/view?usp=drive_link](https://drive.google.com/file/d/156rEq8D0ZnDGRhLiapM4EdwmYfUb0yRr/view?usp=drive_link)
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
